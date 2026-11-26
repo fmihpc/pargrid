@@ -633,7 +633,7 @@ namespace pargrid {
       newHosts.reserve(newCapacity);
       newGlobalIDs.reserve(newCapacity);
       newCellNeighbours.resize(N_neighbours*N_newLocalCells);
-      newNeighbourFlags.reserve(N_newLocalCells);
+      newNeighbourFlags.resize(N_newLocalCells);
 
       // Count the number of cells exported per neighbouring process, and number of cells 
       // imported per neighbouring process. All data needs to be sent (and received) with a 
